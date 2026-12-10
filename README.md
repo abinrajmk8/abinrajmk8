@@ -7,18 +7,6 @@
 
 ---
 
-### 🦊 Published: ZenSpect on Firefox Add-ons
-
-<p>
-  <a href="https://addons.mozilla.org/en-US/firefox/addon/zenspect/"><img src="https://img.shields.io/badge/Get%20ZenSpect-Firefox%20Add--ons-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" /></a>
-  <img src="https://img.shields.io/amo/v/zenspect?style=for-the-badge&label=version" />
-  <img src="https://img.shields.io/amo/users/zenspect?style=for-the-badge&label=users" />
-</p>
-
-A lightweight dev-tools extension to inspect elements, edit CSS live, and explore layout and accessibility without opening DevTools.
-
----
-
 ### 🛠️ Tech Stack
 
 <p align="center">
