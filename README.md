@@ -22,7 +22,6 @@
 | Project | Description | Stack |
 |---|---|---|
 | **[ZenSpect](https://github.com/abinrajmk8/zenspect)** | Developer-tools extension for Zen Browser, Firefox and Chrome. Inspect elements, edit CSS live, and explore box model, flex/grid layout and accessibility without leaving the page. | JavaScript · WebExtensions |
-| **[WebVim](https://github.com/abinrajmk8/webvim)** | Brings Vim-style keyboard editing to web-based code editors, including Google Docs support. | TypeScript · Chrome MV3 |
 | **[SecureShield](https://github.com/abinrajmk8/SecureShield)** | Web-based penetration testing platform with Nmap device discovery, port scanning, vulnerability detection, reporting and AI-driven report analysis. | React · Node.js · Python · MongoDB · Gemini API |
 | **[AURA](https://github.com/abinrajmk8/aura)** | Adaptive Unified Response Agent: an ML-based intrusion detection system that analyses live network traffic in real time. | Python · Streamlit · CICFlowMeter |
 | **[GlassPanel](https://github.com/abinrajmk8/glassDesk)** | macOS-style glass desktop overlay for Linux showing clock, calendar, CPU, memory, network, storage and media controls. Reads stats directly from `/proc` and `/sys`, with no external dependencies. | Python · GTK 3 |
